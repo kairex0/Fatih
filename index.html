@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fatih Türkdönmez</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+    <h1>Fatih Türkdönmez</h1>
+    <p>Web Geliştirici • Modern & Kullanıcı Odaklı Projeler</p>
+
+    <p style="margin-top:10px;">
+        🚀 3+ Proje • 💻 Web Developer • 🎯 Sürekli Gelişim
+    </p>
+
+    <a href="#projects" class="btn">Projelerimi Gör</a>
+</header>
+
+<nav>
+    <a href="#about">Hakkımda</a>
+    <a href="#projects">Projeler</a>
+    <a href="#contact">İletişim</a>
+    <button id="darkToggle">🌙</button>
+</nav>
+
+
+<section id="about">
+    <h2>Hakkımda</h2>
+    <p>
+        Web geliştirme alanında aktif olarak projeler üreten bir geliştiriciyim. Özellikle modern ve kullanıcı odaklı arayüzler geliştirmeye odaklanıyorum. Gerçek projeler üzerinden kendimi sürekli geliştiriyorum.
+    </p>
+</section>
+  
+
+<div class="skills">
+  
+  <div class="bar"><div data-width="90%"></div>HTML</div>
+
+  
+  <div class="bar"><div data-width="85%"></div>CSS</div>
+
+  
+  <div class="bar"><div data-width="75%"></div>PHP</div>
+  
+  <div class="bar"><div data-width="75%"></div>JavaScript</div>
+
+</div>
+
+<section id="projects">
+    <h2>Projelerim</h2>
+
+    <div class="projects-container">
+        <div class="project-card">
+            <h3>Customized-Website</h3>
+            <p>Responsive tasarım, kullanıcı odaklı arayüz ve hızlı yüklenme performansı sağlanmıştır.</p>
+         <a href="https://github.com/kairex0/Customized-Website" target="_blank" class="project-btn">İncele</a></div>
+
+        <div class="project-card">
+            <h3>Corporate-website</h3>
+            <p>Kurumsal firma için geliştirilmiş modern arayüz.</p>
+            <a href="https://github.com/kairex0/Corporate-website" target="_blank" class="project-btn">İncele</a></div>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="contact">
+    <h2>İletişim</h2>
+    <p>Email: fturkdonmez7@gmail.com</p>
+     <p>Tel: 0535 652 5529</p>
+    <a href="https://www.linkedin.com/in/fatih-türkdönmez-56a2b6320" target="_blank" class="social-btn linkedin">🔗 LinkedIn</a>
+   <a href="https://github.com/kairex0" target="_blank" class="btn">GitHub</a>
+</section>
+
+<footer>
+    <p>© 2026 Fatih Türkdönmez</p>
+</footer>
+
+<script>
+const toggle = document.getElementById("darkToggle");
+
+toggle.addEventListener("click", () => {
+    document.body.classList.toggle("dark");
+});
+</script>
+
+</body>
+</html>
+
+
+
+
+<script>
+const cards = document.querySelectorAll('.project-card');
+
+window.addEventListener('scroll', () => {
+      document.querySelectorAll(".bar div").forEach(el => {
+    el.style.width = el.getAttribute("data-width");
+    });
+  cards.forEach(card => {
+    const rect = card.getBoundingClientRect();
+    if(rect.top < window.innerHeight - 100){
+      card.classList.add('show');
+    }
+  });
+});
+</script>
+
